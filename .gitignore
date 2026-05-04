@@ -1,0 +1,5 @@
+practice/benchmark_output/
+practice/delta_output/
+synthea/
+.DS_Store
+.vscode/
